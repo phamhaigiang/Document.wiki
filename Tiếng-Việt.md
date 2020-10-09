@@ -10,5 +10,7 @@
 
 # II. Hướng dẫn sử dụng ứng dụng
 
-[Phần mềm đánh vần](https://youtu.be/Wj-Xic0iBx8)
+[gPoi (Tích hợp chức năng đánh vần)](https://play.google.com/store/apps/details?id=vn.sg.phg.Interest)
+
+[Video hướng dẫn](https://youtu.be/Wj-Xic0iBx8)
 
