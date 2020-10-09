@@ -3,7 +3,7 @@
 ![](https://github.com/phamhaigiang/Document/blob/master/Screenshot_20201010-053939_Settings.jpg)
 
 2. Mục Prefrerend engin chọn Google Text-to-Speech Engine. Nếu chưa hỗ trợ Engine cho tiếng Viêt, nhấn vào icon Setting và chon Install voice data để install
-https://github.com/phamhaigiang/Document/blob/master/Screenshot_20201010-053954_Settings.jpg
+![](https://github.com/phamhaigiang/Document/blob/master/Screenshot_20201010-053954_Settings.jpg)
 
 II. Hướng dẫn sử dụng ứng dụng
 
